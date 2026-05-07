@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tone Analyzer | Precision Communication Intelligence</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body data-theme="dark">
+    <div class="bg-glow glow-1"></div>
+    <div class="bg-glow glow-2"></div>
+    <div class="bg-glow glow-3"></div>
+    <main class="app-shell">
+        <header class="topbar">
+            <div class="topbar-row">
+                <p class="badge">AI Communication Studio</p>
+                <button id="themeToggle" class="theme-toggle" type="button" aria-label="Toggle theme">Light Mode</button>
+            </div>
+            <h1 class="fade-up">Tone Analyzer</h1>
+            <p class="subtitle fade-up delay-1">Understand intent. Remove ambiguity. Communicate with confidence.</p>
+        </header>
+        <section class="panel fade-up delay-2">
+            <label for="messageInput">Message Input</label>
+            <textarea id="messageInput" rows="5" placeholder="Paste or type a message to analyze emotional tone..."></textarea>
+            <div class="actions">
+                <button id="analyzeBtn" class="btn-primary">Analyze Tone</button>
+            </div>
+        </section>
+        <section class="panel results-panel fade-up delay-3" id="resultCard">
+            <div class="result-head">
+                <h2>Analysis Output</h2>
+                <span id="toneChip" class="tone-chip">Waiting for input</span>
+            </div>
+            <p id="explanation">Your analysis result and explanation will appear here.</p>
+            <div class="confidence-wrap">
+                <div class="confidence-label">
+                    <span>Confidence</span>
+                    <span id="confidenceValue">0%</span>
+                </div>
+                <div class="bar">
+                    <div id="confidenceBar"></div>
+                </div>
+            </div>
+            <div class="prob-grid" id="probabilityGrid"></div>
+            <h3>Ensemble ML Insight</h3>
+            <div class="model-grid" id="modelGrid"></div>
+        </section>
+        <section class="panel rewrite-panel fade-up delay-4">
+            <div class="result-head">
+                <h2>Tone Rewrite</h2>
+            </div>
+            <div class="rewrite-controls">
+                <label for="targetTone">Target tone</label>
+                <select id="targetTone">
+                    {% for tone in tones %}
+                    <option value="{{ tone }}">{{ tone.title() }}</option>
+                    {% endfor %}
+                </select>
+                <button id="rewriteBtn" class="btn-secondary">Rewrite Message</button>
+            </div>
+            <div id="rewriteOutput" class="rewrite-output">Rewritten text will appear here.</div>
+        </section>
+    </main>
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>
