@@ -1,198 +1,191 @@
 text,tone
 "Thanks for getting this done so quickly, you are awesome",friendly
-"I really appreciate your thoughtful response",friendly
+I really appreciate your thoughtful response,friendly
 "You helped a lot today, thank you",friendly
 "Great work on that, seriously impressed",friendly
 "Happy to help, we got this",friendly
 "You are amazing, thanks again",friendly
-"That was super kind of you",friendly
-"I value your support a lot",friendly
-"You made my day with that message",friendly
+That was super kind of you,friendly
+I value your support a lot,friendly
+You made my day with that message,friendly
 "Thanks, this means a lot to me",friendly
-"You are such a great friend",friendly
-"Appreciate the quick update and effort",friendly
-"Love how clearly you explained everything",friendly
-"Big thanks for your patience here",friendly
-"You did fantastic work on this one",friendly
+You are such a great friend,friendly
+Appreciate the quick update and effort,friendly
+Love how clearly you explained everything,friendly
+Big thanks for your patience here,friendly
+You did fantastic work on this one,friendly
 "Do this now, I am not asking again",aggressive
-"This is ridiculous and a waste of time",aggressive
-"Why is this still not fixed??",aggressive
-"I am tired of repeating myself",aggressive
-"Stop ignoring instructions and do it",aggressive
-"This is unacceptable behavior",aggressive
-"I said handle it immediately",aggressive
-"You keep making the same mistakes",aggressive
-"This is getting really annoying",aggressive
-"Fix it right away",aggressive
-"What were you even thinking",aggressive
-"I do not care about excuses anymore",aggressive
-"I am done being patient with this",aggressive
-"Handle this now or we are done",aggressive
-"This is a complete mess",aggressive
-"ok",dry
-"k",dry
-"fine",dry
-"sure",dry
-"noted",dry
-"received",dry
-"alright",dry
-"yep",dry
-"seen",dry
-"as discussed",dry
-"works",dry
-"got it",dry
-"understood",dry
-"copy",dry
-"done",dry
+This is ridiculous and a waste of time,aggressive
+Why is this still not fixed??,aggressive
+I am tired of repeating myself,aggressive
+Stop ignoring instructions and do it,aggressive
+This is unacceptable behavior,aggressive
+I said handle it immediately,aggressive
+You keep making the same mistakes,aggressive
+This is getting really annoying,aggressive
+Fix it right away,aggressive
+What were you even thinking,aggressive
+I do not care about excuses anymore,aggressive
+I am done being patient with this,aggressive
+Handle this now or we are done,aggressive
+This is a complete mess,aggressive
+ok,dry
+k,dry
+fine,dry
+sure,dry
+noted,dry
+received,dry
+alright,dry
+yep,dry
+seen,dry
+as discussed,dry
+works,dry
+got it,dry
+understood,dry
+copy,dry
+done,dry
 "Hey gorgeous, you looked amazing today",flirtatious
 "Miss you already, babe",flirtatious
-"You are so cute when you smile",flirtatious
-"Thinking about you all day",flirtatious
-"Good morning handsome",flirtatious
-"You are absolutely adorable",flirtatious
-"Cant wait to see you tonight ;)",flirtatious
-"You always make me blush",flirtatious
+You are so cute when you smile,flirtatious
+Thinking about you all day,flirtatious
+Good morning handsome,flirtatious
+You are absolutely adorable,flirtatious
+Cant wait to see you tonight ;),flirtatious
+You always make me blush,flirtatious
 "Hey pretty, dinner with me?",flirtatious
-"Sweet dreams darling",flirtatious
-"You looked incredible yesterday",flirtatious
-"I miss your voice so much",flirtatious
-"You are my favorite distraction",flirtatious
-"I cannot stop thinking about your eyes",flirtatious
-"You have the cutest laugh",flirtatious
-"Please review the report before noon",neutral
-"I have attached the updated document",neutral
-"Meeting starts at 3 PM in room A",neutral
-"The package was delivered this morning",neutral
-"Reminder that the deadline is Friday",neutral
-"Can you confirm your availability tomorrow",neutral
-"I will send the final version tonight",neutral
-"Please share your feedback when possible",neutral
-"The call has been moved to Monday",neutral
-"Project milestones were updated in the sheet",neutral
-"I completed the requested task",neutral
-"Lets discuss this in our next meeting",neutral
-"The server maintenance is scheduled for 10 PM",neutral
-"Please check the spreadsheet tab named Q2",neutral
-"Budget summary has been uploaded",neutral
+Sweet dreams darling,flirtatious
+You looked incredible yesterday,flirtatious
+I miss your voice so much,flirtatious
+You are my favorite distraction,flirtatious
+I cannot stop thinking about your eyes,flirtatious
+You have the cutest laugh,flirtatious
+Please review the report before noon,neutral
+I have attached the updated document,neutral
+Meeting starts at 3 PM in room A,neutral
+The package was delivered this morning,neutral
+Reminder that the deadline is Friday,neutral
+Can you confirm your availability tomorrow,neutral
+I will send the final version tonight,neutral
+Please share your feedback when possible,neutral
+The call has been moved to Monday,neutral
+Project milestones were updated in the sheet,neutral
+I completed the requested task,neutral
+Lets discuss this in our next meeting,neutral
+The server maintenance is scheduled for 10 PM,neutral
+Please check the spreadsheet tab named Q2,neutral
+Budget summary has been uploaded,neutral
 "Really glad you told me that, it means a lot",friendly
-"I appreciate you taking the time to explain this",friendly
-"You always come through when it matters",friendly
+I appreciate you taking the time to explain this,friendly
+You always come through when it matters,friendly
 "That was really helpful, thank you so much",friendly
-"I am grateful for your support on this",friendly
+I am grateful for your support on this,friendly
 "You handled that perfectly, nice job",friendly
-"Thanks for being so reliable",friendly
+Thanks for being so reliable,friendly
 "I enjoy working with you, makes things easier",friendly
-"You did a great job explaining that",friendly
-"I appreciate your honesty here",friendly
-"Thanks for sticking with me on this",friendly
-"You made this process way smoother",friendly
+You did a great job explaining that,friendly
+I appreciate your honesty here,friendly
+Thanks for sticking with me on this,friendly
+You made this process way smoother,friendly
 "I can always count on you, thank you",friendly
-"That was thoughtful of you to do",friendly
-"Really appreciate your effort on this task",friendly
-
+That was thoughtful of you to do,friendly
+Really appreciate your effort on this task,friendly
 "Seriously, how hard is it to follow simple instructions",aggressive
-"This keeps happening and I am sick of it",aggressive
-"I should not have to explain this again",aggressive
-"You clearly were not paying attention",aggressive
-"This is exactly what I told you not to do",aggressive
-"Why is this still wrong after I explained it",aggressive
-"I do not want to hear any more excuses",aggressive
-"This is beyond frustrating at this point",aggressive
-"You are making this way harder than it needs to be",aggressive
-"I expect this fixed immediately",aggressive
-"This kind of mistake is unacceptable",aggressive
-"I am losing patience with this situation",aggressive
-"Get it together and fix this now",aggressive
-"I cannot believe this is still an issue",aggressive
-"This is not what I asked for at all",aggressive
-
-"ok.",dry
-"kk",dry
-"ight",dry
-"cool",dry
-"whatever",dry
-"fine.",dry
-"alr",dry
-"bet",dry
-"noted.",dry
-"works.",dry
-"ok sure",dry
-"yup.",dry
-"gotcha",dry
-"seen.",dry
-"done.",dry
-
-"I swear you get more attractive every time I see you",flirtatious
-"You are dangerously charming you know that",flirtatious
-"I like talking to you way more than I should",flirtatious
-"You always know how to make me smile",flirtatious
-"I might be catching feelings here",flirtatious
-"You make it really hard to focus sometimes",flirtatious
-"I could listen to you talk all day",flirtatious
-"You looked way too good today honestly",flirtatious
-"I think you are my favorite person lately",flirtatious
-"You have no idea what you do to me",flirtatious
-"I miss seeing your face",flirtatious
-"You make everything more fun",flirtatious
-"I like the way you think",flirtatious
-"You are trouble in the best way",flirtatious
-"I would not mind spending more time with you",flirtatious
-
-"The document has been updated with the latest changes",neutral
-"Please review and provide comments",neutral
-"I will follow up on this tomorrow",neutral
-"The system is currently under maintenance",neutral
-"Your request has been received",neutral
-"Data has been successfully processed",neutral
-"The report will be finalized by end of day",neutral
-"Please confirm once completed",neutral
-"The meeting agenda was shared earlier",neutral
-"I will check and get back to you",neutral
-"The issue has been logged in the system",neutral
-"We can revisit this next week",neutral
-"All tasks have been assigned",neutral
-"Please refer to the attached file",neutral
-"The update has been deployed",neutral
-
-"Wow, finally decided to respond huh",passive_aggressive
-"Nice of you to show up on time for once",passive_aggressive
-"I guess I will just handle everything myself",passive_aggressive
-"Thanks for the last minute notice",passive_aggressive
-"Good to know this was not a priority",passive_aggressive
-"I love how this keeps getting delayed",passive_aggressive
-"Sure, take your time like always",passive_aggressive
-"I was not expecting much anyway",passive_aggressive
-"Glad I could count on you... again",passive_aggressive
-"Interesting choice, but okay",passive_aggressive
-
-"I am really stressed about everything right now",emotional
-"I do not feel like I am doing well lately",emotional
-"Today has been overwhelming honestly",emotional
-"I feel kind of lost at the moment",emotional
-"I am just really tired of everything",emotional
-"It has been a rough couple of days",emotional
-"I do not know how to deal with this",emotional
-"I feel like I am falling behind",emotional
-"I just need a break from all of this",emotional
-"I am not feeling great today",emotional
-
-"LOL sure buddy",sarcastic
-"Yeah because that worked so well last time",sarcastic
-"Great idea... totally flawless",sarcastic
-"Oh yeah that makes perfect sense",sarcastic
-"Nice job breaking it even more",sarcastic
-"That is exactly what we needed, obviously",sarcastic
-"Brilliant move, really",sarcastic
-"Sure, nothing could possibly go wrong",sarcastic
-"Amazing, just amazing",sarcastic
-"Yeah right, like that will happen",sarcastic
-"you are a bitch",aggressive
-"this is fucking stupid",aggressive
-"shut the fuck up",aggressive
-"you dumbass fix it now",aggressive
-"stop acting like an asshole",aggressive
-"i hate you",aggressive
-"you are trash",aggressive
-"i want to punch you",aggressive
-"you are a joke",aggressive
-"nobody wants your useless input",aggressive
+This keeps happening and I am sick of it,aggressive
+I should not have to explain this again,aggressive
+You clearly were not paying attention,aggressive
+This is exactly what I told you not to do,aggressive
+Why is this still wrong after I explained it,aggressive
+I do not want to hear any more excuses,aggressive
+This is beyond frustrating at this point,aggressive
+You are making this way harder than it needs to be,aggressive
+I expect this fixed immediately,aggressive
+This kind of mistake is unacceptable,aggressive
+I am losing patience with this situation,aggressive
+Get it together and fix this now,aggressive
+I cannot believe this is still an issue,aggressive
+This is not what I asked for at all,aggressive
+ok.,dry
+kk,dry
+ight,dry
+cool,dry
+whatever,dry
+fine.,dry
+alr,dry
+bet,dry
+noted.,dry
+works.,dry
+ok sure,dry
+yup.,dry
+gotcha,dry
+seen.,dry
+done.,dry
+I swear you get more attractive every time I see you,flirtatious
+You are dangerously charming you know that,flirtatious
+I like talking to you way more than I should,flirtatious
+You always know how to make me smile,flirtatious
+I might be catching feelings here,flirtatious
+You make it really hard to focus sometimes,flirtatious
+I could listen to you talk all day,flirtatious
+You looked way too good today honestly,flirtatious
+I think you are my favorite person lately,flirtatious
+You have no idea what you do to me,flirtatious
+I miss seeing your face,flirtatious
+You make everything more fun,flirtatious
+I like the way you think,flirtatious
+You are trouble in the best way,flirtatious
+I would not mind spending more time with you,flirtatious
+The document has been updated with the latest changes,neutral
+Please review and provide comments,neutral
+I will follow up on this tomorrow,neutral
+The system is currently under maintenance,neutral
+Your request has been received,neutral
+Data has been successfully processed,neutral
+The report will be finalized by end of day,neutral
+Please confirm once completed,neutral
+The meeting agenda was shared earlier,neutral
+I will check and get back to you,neutral
+The issue has been logged in the system,neutral
+We can revisit this next week,neutral
+All tasks have been assigned,neutral
+Please refer to the attached file,neutral
+The update has been deployed,neutral
+"Wow, finally decided to respond huh",aggressive
+Nice of you to show up on time for once,aggressive
+I guess I will just handle everything myself,aggressive
+Thanks for the last minute notice,aggressive
+Good to know this was not a priority,aggressive
+I love how this keeps getting delayed,aggressive
+"Sure, take your time like always",aggressive
+I was not expecting much anyway,aggressive
+Glad I could count on you... again,aggressive
+"Interesting choice, but okay",aggressive
+I am really stressed about everything right now,neutral
+I do not feel like I am doing well lately,neutral
+Today has been overwhelming honestly,neutral
+I feel kind of lost at the moment,neutral
+I am just really tired of everything,neutral
+It has been a rough couple of days,neutral
+I do not know how to deal with this,neutral
+I feel like I am falling behind,neutral
+I just need a break from all of this,neutral
+I am not feeling great today,neutral
+LOL sure buddy,aggressive
+Yeah because that worked so well last time,aggressive
+Great idea... totally flawless,aggressive
+Oh yeah that makes perfect sense,aggressive
+Nice job breaking it even more,aggressive
+"That is exactly what we needed, obviously",aggressive
+"Brilliant move, really",aggressive
+"Sure, nothing could possibly go wrong",aggressive
+"Amazing, just amazing",aggressive
+"Yeah right, like that will happen",aggressive
+you are a bitch,aggressive
+this is fucking stupid,aggressive
+shut the fuck up,aggressive
+you dumbass fix it now,aggressive
+stop acting like an asshole,aggressive
+i hate you,aggressive
+you are trash,aggressive
+i want to punch you,aggressive
+you are a joke,aggressive
+nobody wants your useless input,aggressive

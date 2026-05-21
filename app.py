@@ -10,7 +10,7 @@ engine = ToneEngine()
 
 @app.route("/")
 def index():
-    return render_template("index.html", tones=engine.tones)
+    return render_template("index.html", tones=engine.tones, audiences=engine.audiences)
 
 
 @app.route("/api/analyze", methods=["POST"])
@@ -34,8 +34,18 @@ def rewrite_text():
     payload = request.get_json(silent=True) or {}
     text = payload.get("text", "")
     target_tone = payload.get("target_tone", "neutral")
-    rewritten = engine.rewrite(text, target_tone)
-    return jsonify({"rewritten_text": rewritten, "target_tone": target_tone})
+    audience = payload.get("audience", "general")
+    result = engine.rewrite(text, target_tone, audience)
+    return jsonify(
+        {
+            "rewritten_text": result.rewritten_text,
+            "target_tone": result.target_tone,
+            "audience": result.audience,
+            "source_tone": result.source_tone,
+            "ml_confidence": result.ml_confidence,
+            "candidates_scored": result.candidates_scored,
+        }
+    )
 
 
 if __name__ == "__main__":

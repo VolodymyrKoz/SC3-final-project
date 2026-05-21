@@ -246,9 +246,29 @@ h3 { margin: 16px 0 10px; font-size: 0.95rem; color: var(--muted); }
 
 .rewrite-controls {
     display: grid;
-    grid-template-columns: 1fr auto;
+    grid-template-columns: 1fr 1fr auto;
     gap: 12px;
     align-items: end;
+}
+
+.rewrite-field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.beta-tag {
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: var(--muted);
+    text-transform: lowercase;
+    vertical-align: middle;
+}
+
+.rewrite-meta {
+    margin-top: 8px;
+    color: var(--muted);
+    font-size: 0.86rem;
 }
 
 .rewrite-output {

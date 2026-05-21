@@ -2,6 +2,7 @@ const messageInput = document.getElementById("messageInput");
 const analyzeBtn = document.getElementById("analyzeBtn");
 const rewriteBtn = document.getElementById("rewriteBtn");
 const targetTone = document.getElementById("targetTone");
+const targetAudience = document.getElementById("targetAudience");
 const explanation = document.getElementById("explanation");
 const toneChip = document.getElementById("toneChip");
 const confidenceValue = document.getElementById("confidenceValue");
@@ -9,6 +10,7 @@ const confidenceBar = document.getElementById("confidenceBar");
 const probabilityGrid = document.getElementById("probabilityGrid");
 const modelGrid = document.getElementById("modelGrid");
 const rewriteOutput = document.getElementById("rewriteOutput");
+const rewriteMeta = document.getElementById("rewriteMeta");
 const themeToggle = document.getElementById("themeToggle");
 
 const toneClasses = ["friendly", "aggressive", "dry", "flirtatious", "neutral"];
@@ -103,6 +105,7 @@ async function rewriteText() {
     const text = messageInput.value.trim();
     if (!text) {
         rewriteOutput.textContent = "Type a message first to rewrite it.";
+        rewriteMeta.textContent = "";
         return;
     }
 
@@ -113,18 +116,27 @@ async function rewriteText() {
         const response = await fetch("/api/rewrite", {
             method: "POST",
             headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({ text, target_tone: targetTone.value }),
+            body: JSON.stringify({
+                text,
+                target_tone: targetTone.value,
+                audience: targetAudience.value,
+            }),
         });
 
         if (!response.ok) {
             throw new Error("Rewrite request failed.");}
         const data = await response.json();
         rewriteOutput.textContent = data.rewritten_text || "No rewrite generated.";
+        const mlPct = Math.round((data.ml_confidence || 0) * 100);
+        const scored = data.candidates_scored || 0;
+        rewriteMeta.textContent =
+            `(beta) ML confidence: ${mlPct}% · scored ${scored} candidates · source tone: ${data.source_tone || "unknown"} · experimental output`;
     } catch (error) {
         rewriteOutput.textContent = error.message;
+        rewriteMeta.textContent = "";
     } finally {
         rewriteBtn.disabled = false;
-        rewriteBtn.textContent = "Rewrite Message";}}
+        rewriteBtn.textContent = "Rewrite Message (beta)";}}
 analyzeBtn.addEventListener("click", analyzeText);
 rewriteBtn.addEventListener("click", rewriteText);
 themeToggle.addEventListener("click", () => {

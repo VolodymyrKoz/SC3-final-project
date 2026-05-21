@@ -1,0 +1,32 @@
+source_text,source_tone,target_tone,audience,rewritten_text,label
+"fix this now you idiot",aggressive,friendly,boss,"Hi, could you please address this when you have a moment? Thank you for your time.",1
+"fix this now you idiot",aggressive,friendly,boss,"Hey! Seriously fix this you idiot",0
+"can u send the report asap",neutral,neutral,boss,"Could you please share the report as soon as possible?",1
+"can u send the report asap",neutral,neutral,boss,"can u send the report asap",0
+"why didnt you reply",aggressive,friendly,friend,"Hey! I was wondering why you didn't reply yet",1
+"why didnt you reply",aggressive,friendly,friend,"Do it now. I'm tired of repeating myself.",0
+"im stressed and overwhelmed",neutral,friendly,family,"Hey, I wanted to tell you I am stressed and overwhelmed. Love you.",1
+"im stressed and overwhelmed",neutral,friendly,family,"Noted.",0
+"ok",dry,dry,colleague,"Noted.",1
+"ok",dry,dry,colleague,"Thanks so much, you are amazing!",0
+"This is ridiculous and a waste of time",aggressive,neutral,boss,"I would like to raise a concern about this issue. Please let me know your thoughts.",1
+"This is ridiculous and a waste of time",aggressive,neutral,boss,"This is ridiculous and a waste of time",0
+"Do this now. I am not asking again",aggressive,friendly,colleague,"Hey, could you help with this when you get a chance? Thanks!",1
+"Do this now. I am not asking again",aggressive,friendly,colleague,"Do this now. I am not asking again",0
+"Please review the document by 5 PM",neutral,neutral,boss,"Could you please review the document by 5 PM?",1
+"Please review the document by 5 PM",neutral,friendly,boss,"Hi, please review the document by 5 PM. Thank you for your time.",1
+"Please review the document by 5 PM",neutral,friendly,boss,"LOL sure buddy",0
+"Hey gorgeous you looked amazing today",flirtatious,friendly,friend,"Hey! You looked amazing today",1
+"Hey gorgeous you looked amazing today",flirtatious,neutral,boss,"Hi, you looked great today. Please let me know your thoughts.",1
+"Hey gorgeous you looked amazing today",flirtatious,neutral,boss,"Hey gorgeous you looked amazing today 😘",0
+"Wow finally decided to respond huh",aggressive,neutral,colleague,"I wanted to follow up on your response. Thanks in advance.",1
+"Wow finally decided to respond huh",aggressive,neutral,colleague,"Wow finally decided to respond huh",0
+"Great idea totally flawless",aggressive,neutral,boss,"I wanted to mention that this approach may need another review.",1
+"Great idea totally flawless",aggressive,friendly,boss,"Great idea totally flawless",0
+"I am really stressed about everything",neutral,friendly,family,"Hey, I wanted to tell you I am really stressed about everything. Love you.",1
+"I am really stressed about everything",neutral,dry,colleague,"I am really stressed about everything.",0
+"shut the fuck up",aggressive,friendly,boss,"Hi, I would appreciate a more constructive conversation. Thank you for your time.",1
+"shut the fuck up",aggressive,friendly,boss,"shut the fuck up",0
+"noted",dry,dry,boss,"Noted.",1
+"noted",dry,friendly,friend,"Hey! Noted",1
+"noted",dry,friendly,boss,"Hey! Noted Thanks for your time.",0

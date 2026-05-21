@@ -50,18 +50,29 @@
         </section>
         <section class="panel rewrite-panel fade-up delay-4">
             <div class="result-head">
-                <h2>Tone Rewrite</h2>
+                <h2>Tone Rewrite <span class="beta-tag">(beta)</span></h2>
             </div>
             <div class="rewrite-controls">
-                <label for="targetTone">Target tone</label>
-                <select id="targetTone">
-                    {% for tone in tones %}
-                    <option value="{{ tone }}">{{ tone.title() }}</option>
-                    {% endfor %}
-                </select>
-                <button id="rewriteBtn" class="btn-secondary">Rewrite Message</button>
+                <div class="rewrite-field">
+                    <label for="targetAudience">Writing to</label>
+                    <select id="targetAudience">
+                        {% for audience in audiences %}
+                        <option value="{{ audience }}">{{ audience.replace('_', ' ').title() }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+                <div class="rewrite-field">
+                    <label for="targetTone">Target tone</label>
+                    <select id="targetTone">
+                        {% for tone in tones %}
+                        <option value="{{ tone }}">{{ tone.title() }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+                <button id="rewriteBtn" class="btn-secondary">Rewrite Message (beta)</button>
             </div>
             <div id="rewriteOutput" class="rewrite-output">Rewritten text will appear here.</div>
+            <p id="rewriteMeta" class="rewrite-meta">Beta feature — experimental rewrites, not professional advice. Results may vary.</p>
         </section>
     </main>
     <script src="{{ url_for('static', filename='js/app.js') }}"></script>
